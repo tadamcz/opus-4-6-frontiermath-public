@@ -1,0 +1,1 @@
+Construct a degree 19 polynomial $p(x) \in \mathbb{C}[x]$ such that $X:=\{p(x) = p(y)\} \subset \mathbb{P}^1 \times \mathbb{P}^1$ has at least 3 (but not all linear) irreducible components over $\mathbb{C}$. Choose $p(x)$ to be odd, monic, have real coefficients and linear coefficient -19 and calculate $p(19)$.
